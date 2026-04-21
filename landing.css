@@ -1,0 +1,127 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.header{
+  background-color:black;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  color: white;
+  font-family: 'Times New Roman', Times, serif;
+  font-weight: bold;
+}
+
+
+
+
+.nav ul{display: flex;
+  
+  flex-direction: row;
+  justify-items: end;
+  padding: 17px;
+  gap: 20px;
+  list-style-type: none;
+  
+  /*background-color: rgb(255, 0, 25);*/
+  margin-left: 20px;
+  margin-left: 800px;
+  
+
+  
+}
+.section{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  margin-top: 30px;
+  gap: 50px;
+  background-color: black;
+  color: white;
+  margin-top: 0px;
+  
+}
+
+.awesome{
+  height: 400px;
+  width: 400px;
+  padding: 20px;
+  margin-top: 40px;
+
+}
+h1{
+  margin-bottom: 5px;
+}
+
+.one{
+
+  margin-top: 10px;
+  padding: 5px;
+  background-color: rgb(28, 28, 210);
+  color: white;
+}
+.image{
+  margin-top: 60px;
+  margin-left: 40px;
+  
+  
+  
+  
+}
+
+.products{
+  background-color: white;
+  color: black;
+  margin-top: 5px;
+}
+
+h2{
+  text-align: center;
+}
+
+.images{
+  
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 25px;
+  padding: 20px;
+}
+
+.quote{
+  
+  background-color: rgb(228, 235, 242);
+ /* width: 300px;
+  height: 200px;*/
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  margin-top: 10px;
+  padding: 10px;
+}
+
+.cta{
+  
+  
+  background-color: blue;
+  color: white;
+  
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 40px;
+padding: 5px;
+margin-left: 350px;
+margin-right: 350px;
+}
+.two{
+  border-radius: 5px;
+  padding: 2px;
+  background-color: blue;
+  color: white;
+  border: 2px solid white;
+  height:  20px;
+  margin-top: 10px;
+}
